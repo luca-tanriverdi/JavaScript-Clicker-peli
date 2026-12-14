@@ -1,1 +1,38 @@
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.start-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.start-button {
+    align-items: center;
+    padding: 24px 48px;
+    border-radius: 16px;
+    background: #2825eb;
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(44, 45, 48, 0.35);
+}
+
+.start-button:hover {
+    background: #00aeff;
+}
+
+.start-button:focus-visible {
+    outline: 4px solid #93c5fd;
+    outline-offset: 6px;
+}
