@@ -10,6 +10,21 @@ body {
     background-color: #f0f0f0;
 }
 
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 3rem;
+    color: #2b4ad3;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2rem;
+    color: #3257fc;
+    opacity: 0.8;
+}
+
 .aloitusruutu {
     min-height: 100vh;
     display: flex;
@@ -38,14 +53,75 @@ body {
     outline-offset: 6px;
 }
 
-.Reset {
-    position: absolute;
-    top: 16px;
-    left: 50%;
-    transform: translateX(-50%);
+.peliruutu {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.pisteet {
+    font-size: 1.5rem;
+}
+
+.tuotto {
+    color: #475569;
+}
+
+.click-nappi,
+.upgrade-nappi {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.click-nappi {
+    width: 180px;
+    height: 180px;
+    margin: 24px auto 20px;
+    border-radius: 50%;
+    background: #2825eb;
+    color: #ffffff;
+    font-size: 1.5rem;
+    box-shadow: 0 8px 0 #17149e;
+}
+
+.click-nappi:hover {
+    background: #0051ff;
+}
+
+.click-nappi:active {
+    transform: scale(.98);
+    box-shadow: 0 3px 0 #17149e;
+}
+
+.click-nappi:focus-visible {
+    outline-offset: 6px;
+}
+
+.upgrade-nappi {
+    padding: 14px;
+    background: #154585;
+    color: #dbdbdb;
+}
+
+.upgrade-nappi:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
 }
 
 .reset-nappi {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    right: 0;
+    width: fit-content;
+    margin-inline: auto;
+    border: 0;
     padding: 12px 24px;
     border-radius: 8px;
     background: #2825eb;
@@ -53,13 +129,10 @@ body {
     font-size: 1rem;
     font-weight: 700;
     text-decoration: none;
+    cursor: pointer;
 }
 
 .reset-nappi:hover {
     background: #0051ff;
 }
 
-.reset-nappi:focus-visible {
-    outline: 4px solid #93c5fd;
-    outline-offset: 6px;
-}

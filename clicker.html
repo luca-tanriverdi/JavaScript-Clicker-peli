@@ -7,9 +7,24 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="Reset">
-        <a class="reset-nappi" href="index.html">Nollaa</a>
+    <main class="peliruutu">
+        <button id="reset-nappi" class="reset-nappi" type="button">Nollaa</button>
+
+        <section class="pelikortti" aria-label="Clicker-peli">
+            <h1>Lucan Clicker-peli</h1>
+            <p class="pisteet" aria-live="polite">Pisteet: <strong id="pisteet">0</strong></p>
+            <p class="tuotto">Jokainen klikkaus: <strong id="per-click">1</strong></p>
+
+            <button id="click-nappi" class="click-nappi" type="button">
+                Klikkaa!
+            </button>
+
+            <button id="upgrade-nappi" class="upgrade-nappi" type="button">
+                Päivitä klikkaus (<span id="upgrade-hinta">10</span> pistettä)
+            </button>
+        </section>
     </main>
-    
+
+    <script src="main.js"></script>
 </body>
 </html>
