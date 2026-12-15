@@ -136,3 +136,7 @@ h2 {
     background: #0051ff;
 }
 
+.reset-nappi:focus-visible {
+    outline: 4px solid #93c5fd;
+    outline-offset: 6px;
+}
