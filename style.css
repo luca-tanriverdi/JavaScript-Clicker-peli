@@ -37,3 +37,29 @@ body {
     outline: 4px solid #93c5fd;
     outline-offset: 6px;
 }
+
+.Reset {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.reset-nappi {
+    padding: 12px 24px;
+    border-radius: 8px;
+    background: #2825eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.reset-nappi:hover {
+    background: #0051ff;
+}
+
+.reset-nappi:focus-visible {
+    outline: 4px solid #93c5fd;
+    outline-offset: 6px;
+}
